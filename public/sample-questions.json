@@ -1,0 +1,5 @@
+[
+  {"examType":"JAMB","subject":"Mathematics","topic":"Algebra","difficulty":"Easy","question":"If 2x + 5 = 13, what is the value of x?","options":["3","4","5","6"],"correctIndex":1,"explanation":"2x = 13 - 5 = 8, so x = 4.","sourceType":"Practice - Original"},
+  {"examType":"JAMB","subject":"English Language","topic":"Comprehension","difficulty":"Easy","question":"Choose the word nearest in meaning to BRAVE.","options":["Fearful","Bold","Weak","Quiet"],"correctIndex":1,"explanation":"Brave means bold / courageous.","sourceType":"Practice - Original"},
+  {"examType":"JAMB","subject":"Physics","topic":"Motion","difficulty":"Medium","question":"A car accelerates from rest at 2 m/s² for 5 s. Its final velocity is:","options":["5 m/s","10 m/s","15 m/s","20 m/s"],"correctIndex":1,"explanation":"v = u + at = 0 + 2 × 5 = 10 m/s.","sourceType":"Practice - Original"}
+]

@@ -1,0 +1,10 @@
+{
+  "name": "KINGMANU CBT MASTER",
+  "short_name": "Kingmanu CBT",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0A1A3A",
+  "theme_color": "#0A1A3A",
+  "description": "CBT preparation for JAMB, WAEC and NECO — Kingmanu Techinitiative",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }]
+}

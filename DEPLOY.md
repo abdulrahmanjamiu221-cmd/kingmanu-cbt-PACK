@@ -19,11 +19,23 @@ git push -u origin main
 ```
 
 ## 3. Vercel
+
+This is a static site: `index.html` and `vercel.json` are in the repository root, and there is no build step. `vercel.json` sets the output directory to the repository root.
+
+### Import from GitHub
+1. In Vercel, choose **Add New → Project** and import this repository.
+2. Set **Root Directory** to the folder containing `index.html` (the repository root, `./`).
+3. Set **Framework Preset** to **Other**. Leave the build and install commands empty. Keep **Output Directory** as `.` (the value in `vercel.json`).
+4. Deploy. The site should open at the deployment's `.vercel.app` URL.
+
+### Deploy with the CLI
+Open a terminal in the folder containing `index.html`, then run:
+
 ```bash
-npm i -g vercel
-vercel
+npx vercel --prod
 ```
-Or: vercel.com → New Project → Import Git Repository → Deploy.
+
+If the root URL still shows a Vercel 404, check the deployment's **Build Logs** and confirm the selected Root Directory contains both `index.html` and `vercel.json`. Also test the deployment's `.vercel.app` URL directly before troubleshooting a custom domain; the domain must be assigned to this Vercel project.
 
 ## 4. Netlify
 - Drag-and-drop: app.netlify.com/drop → drag this folder.
